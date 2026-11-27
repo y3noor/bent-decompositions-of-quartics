@@ -1,0 +1,10 @@
+/HANDOFF.md
+/challenge_10_*.zip
+/challenge_10.tex
+/challenge_10_v*.pdf
+
+/reproduce/**/__pycache__/
+/reproduce/six-summand/class-rm48h-rep.txt
+/reproduce/six-summand/six_bound_independent_check.json
+/reproduce/contraction-ranks/independent_certificate_check.json
+/reproduce/contraction-ranks/negative_audit_independent_check.json

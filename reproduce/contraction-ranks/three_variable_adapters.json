@@ -1,0 +1,514 @@
+[
+  {
+    "A3_hex": "0x0",
+    "adapter_hex": "0x96695aa56699aa55c33c0ff033ccff0096965a5a6666aaaa3c3cf0f0cccc0000"
+  },
+  {
+    "A3_hex": "0x3",
+    "adapter_hex": "0x718e3ac5d22d996617e85ca3b44bff0072723939d1d19a9ae8e8a3a34b4b0000"
+  },
+  {
+    "A3_hex": "0x5",
+    "adapter_hex": "0x718e5ca3b44b996617e83ac5d22dff0074745959b1b19c9ce8e8c5c52d2d0000"
+  },
+  {
+    "A3_hex": "0x6",
+    "adapter_hex": "0xb24d9c63748b5aa517e839c6d12eff00b4b49a9a72725c5ce8e8c6c62e2e0000"
+  },
+  {
+    "A3_hex": "0x9",
+    "adapter_hex": "0xb14e9c63788755aa1be436c9d22dff00b8b8959571715c5ce4e4c9c92d2d0000"
+  },
+  {
+    "A3_hex": "0xa",
+    "adapter_hex": "0x728d5ca3b84796691be435cad12eff0078785656b2b29c9ce4e4caca2e2e0000"
+  },
+  {
+    "A3_hex": "0xc",
+    "adapter_hex": "0x748b3ac5d82796691de253acb14eff0078783636d4d49a9ae2e2acac4e4e0000"
+  },
+  {
+    "A3_hex": "0xf",
+    "adapter_hex": "0x6699aa556996a55a3cc3f00f33ccff006969a5a56666aaaac3c30f0fcccc0000"
+  },
+  {
+    "A3_hex": "0x11",
+    "adapter_hex": "0x4db2748b9c63a55a17e82ed1c639ff005c5c65658d8db4b4e8e8d1d139390000"
+  },
+  {
+    "A3_hex": "0x12",
+    "adapter_hex": "0x8e71b44b5ca3669917e82dd2c53aff009c9ca6a64e4e7474e8e8d2d23a3a0000"
+  },
+  {
+    "A3_hex": "0x14",
+    "adapter_hex": "0x8e71d22d3ac5669917e84bb4a35cff009a9ac6c62e2e7272e8e8b4b45c5c0000"
+  },
+  {
+    "A3_hex": "0x17",
+    "adapter_hex": "0xc639b24dd12ea55a9c63e8178b74ff00d1d1a5a5c6c6b2b26363171774740000"
+  },
+  {
+    "A3_hex": "0x18",
+    "adapter_hex": "0x4eb1d22d36c9aa551be48778639cff005656caca2e2eb2b2e4e478789c9c0000"
+  },
+  {
+    "A3_hex": "0x1b",
+    "adapter_hex": "0xca35728dd12e69965ca3e41b47b8ff00d1d16969caca7272a3a31b1bb8b80000"
+  },
+  {
+    "A3_hex": "0x1d",
+    "adapter_hex": "0xac53748bb14e69963ac5e21d27d8ff00b1b16969acac7474c5c51d1dd8d80000"
+  },
+  {
+    "A3_hex": "0x1e",
+    "adapter_hex": "0x6c93b44b728daa5539c6e11e27d8ff007272aaaa6c6cb4b4c6c61e1ed8d80000"
+  },
+  {
+    "A3_hex": "0x21",
+    "adapter_hex": "0x8d72b44b6c9355aa27d81ee1c639ff00acac95954d4d7474d8d8e1e139390000"
+  },
+  {
+    "A3_hex": "0x22",
+    "adapter_hex": "0x4eb1748bac53966927d81de2c53aff006c6c56568e8eb4b4d8d8e2e23a3a0000"
+  },
+  {
+    "A3_hex": "0x24",
+    "adapter_hex": "0x4eb1e21d3ac5966927d88b7453acff006a6ac6c61e1eb2b2d8d87474acac0000"
+  },
+  {
+    "A3_hex": "0x27",
+    "adapter_hex": "0xc639728de11e55aa6c93d8274bb4ff00e1e15555c6c6727293932727b4b40000"
+  },
+  {
+    "A3_hex": "0x28",
+    "adapter_hex": "0x8e71e21d36c95aa52bd447b8936cff00a6a6caca1e1e7272d4d4b8b86c6c0000"
+  },
+  {
+    "A3_hex": "0x2b",
+    "adapter_hex": "0xca35b24de11e9966ac53d42b8778ff00e1e19999cacab2b253532b2b78780000"
+  },
+  {
+    "A3_hex": "0x2d",
+    "adapter_hex": "0x5ca3b44b718e99663ac5d22d17e8ff00717199995c5cb4b4c5c52d2de8e80000"
+  },
+  {
+    "A3_hex": "0x2e",
+    "adapter_hex": "0x9c63748bb24d5aa539c6d12e17e8ff00b2b25a5a9c9c7474c6c62e2ee8e80000"
+  },
+  {
+    "A3_hex": "0x30",
+    "adapter_hex": "0x5ca32ed1e41b966935ca47b88d72ff006c6c1e1ed4d4a6a6cacab8b872720000"
+  },
+  {
+    "A3_hex": "0x33",
+    "adapter_hex": "0x5aa5aa55699699663cc3cc330ff0ff00696999995a5aaaaac3c33333f0f00000"
+  },
+  {
+    "A3_hex": "0x35",
+    "adapter_hex": "0xb8475ca38d7269962ed1ca351be4ff008d8d6969b8b85c5cd1d13535e4e40000"
+  },
+  {
+    "A3_hex": "0x36",
+    "adapter_hex": "0x78879c634eb1aa552dd2c9361be4ff004e4eaaaa78789c9cd2d23636e4e40000"
+  },
+  {
+    "A3_hex": "0x39",
+    "adapter_hex": "0x748b9c634db2a55a2ed1c63917e8ff004d4da5a574749c9cd1d13939e8e80000"
+  },
+  {
+    "A3_hex": "0x3a",
+    "adapter_hex": "0xb44b5ca38e7166992dd2c53a17e8ff008e8e6666b4b45c5cd2d23a3ae8e80000"
+  },
+  {
+    "A3_hex": "0x3c",
+    "adapter_hex": "0x5aa5aa556699966933ccc33c0ff0ff00666696965a5aaaaacccc3c3cf0f00000"
+  },
+  {
+    "A3_hex": "0x3f",
+    "adapter_hex": "0x8e71a35cb44b9966e817c53ad22dff00b1b19c9c8b8ba6a617173a3a2d2d0000"
+  },
+  {
+    "A3_hex": "0x41",
+    "adapter_hex": "0x1de2d42b6c93a55a47b88e7136c9ff005c5c95952d2de4e4b8b87171c9c90000"
+  },
+  {
+    "A3_hex": "0x42",
+    "adapter_hex": "0x2ed1e41b5ca3966947b88d7235caff006c6ca6a61e1ed4d4b8b87272caca0000"
+  },
+  {
+    "A3_hex": "0x44",
+    "adapter_hex": "0x2ed1728dca35966947b81be4a35cff006a6a36368e8ed2d2b8b8e4e45c5c0000"
+  },
+  {
+    "A3_hex": "0x47",
+    "adapter_hex": "0x36c9e21d718ea55a6c93b8472bd4ff007171a5a53636e2e293934747d4d40000"
+  },
+  {
+    "A3_hex": "0x48",
+    "adapter_hex": "0x1ee1728dc639aa554bb427d8936cff0056563a3a8e8ee2e2b4b4d8d86c6c0000"
+  },
+  {
+    "A3_hex": "0x4b",
+    "adapter_hex": "0x3ac5d22d718e99665ca3b44b17e8ff00717199993a3ad2d2a3a34b4be8e80000"
+  },
+  {
+    "A3_hex": "0x4d",
+    "adapter_hex": "0xac53d42be11e9966ca35b24d8778ff00e1e19999acacd4d435354d4d78780000"
+  },
+  {
+    "A3_hex": "0x4e",
+    "adapter_hex": "0x9c63e41bd22daa55c936b14e8778ff00d2d2aaaa9c9ce4e436364e4e78780000"
+  },
+  {
+    "A3_hex": "0x50",
+    "adapter_hex": "0x3ac54eb1e21d966953ac27d88b74ff006a6a1e1eb2b2c6c6acacd8d874740000"
+  },
+  {
+    "A3_hex": "0x53",
+    "adapter_hex": "0x1ee1ca354db299667887ac532bd4ff004d4d99991e1ecaca87875353d4d40000"
+  },
+  {
+    "A3_hex": "0x55",
+    "adapter_hex": "0x3cc3cc33699699665aa5aa550ff0ff00696999993c3ccccca5a55555f0f00000"
+  },
+  {
+    "A3_hex": "0x56",
+    "adapter_hex": "0x78879a652ed1cc334bb4a9561de2ff002e2ecccc78789a9ab4b45656e2e20000"
+  },
+  {
+    "A3_hex": "0x59",
+    "adapter_hex": "0x728d9a652bd4c33c4eb1a65917e8ff002b2bc3c372729a9ab1b15959e8e80000"
+  },
+  {
+    "A3_hex": "0x5a",
+    "adapter_hex": "0x3cc3cc336699966955aaa55a0ff0ff00666696963c3cccccaaaa5a5af0f00000"
+  },
+  {
+    "A3_hex": "0x5c",
+    "adapter_hex": "0x2ed1ca35728d966947b8a35c1be4ff00727296962e2ecacab8b85c5ce4e40000"
+  },
+  {
+    "A3_hex": "0x5f",
+    "adapter_hex": "0x8e71c53ad22d9966e817a35cb44bff00d1d19a9a8d8dc6c617175c5c4b4b0000"
+  },
+  {
+    "A3_hex": "0x60",
+    "adapter_hex": "0x36c94eb1d22daa55639c1be48778ff0056562e2eb2b2caca9c9ce4e478780000"
+  },
+  {
+    "A3_hex": "0x63",
+    "adapter_hex": "0x2ed1c6394db2a55a748b9c6317e8ff004d4da5a52e2ec6c68b8b6363e8e80000"
+  },
+  {
+    "A3_hex": "0x65",
+    "adapter_hex": "0x4eb1a6592bd4c33c728d9a6517e8ff002b2bc3c34e4ea6a68d8d6565e8e80000"
+  },
+  {
+    "A3_hex": "0x66",
+    "adapter_hex": "0x3cc3cc335aa5aa55699699660ff0ff005a5aaaaa3c3ccccc96966666f0f00000"
+  },
+  {
+    "A3_hex": "0x69",
+    "adapter_hex": "0x3cc3cc3355aaa55a669996690ff0ff005555a5a53c3ccccc99996969f0f00000"
+  },
+  {
+    "A3_hex": "0x6a",
+    "adapter_hex": "0x1ee1a659748bcc332dd2956a47b8ff007474cccc1e1ea6a6d2d26a6ab8b80000"
+  },
+  {
+    "A3_hex": "0x6c",
+    "adapter_hex": "0x1ee1c639728daa554bb4936c27d8ff007272aaaa1e1ec6c6b4b46c6cd8d80000"
+  },
+  {
+    "A3_hex": "0x6f",
+    "adapter_hex": "0x8e71c936e21da55ad42b936cb847ff00e1e1a6a68d8dcaca2b2b6c6c47470000"
+  },
+  {
+    "A3_hex": "0x71",
+    "adapter_hex": "0x6c93d42b1de2a55a36c98e7147b8ff001d1da5a56c6cd4d4c9c97171b8b80000"
+  },
+  {
+    "A3_hex": "0x72",
+    "adapter_hex": "0x5ca3e41b2ed1966935ca8d7247b8ff002e2e96965c5ce4e4caca7272b8b80000"
+  },
+  {
+    "A3_hex": "0x74",
+    "adapter_hex": "0x3ac5e21d4eb1966953ac8b7427d8ff004e4e96963a3ae2e2acac7474d8d80000"
+  },
+  {
+    "A3_hex": "0x77",
+    "adapter_hex": "0xb24dd12ec639a55ae8178b749c63ff00c5c5a6a6b1b1d2d21717747463630000"
+  },
+  {
+    "A3_hex": "0x78",
+    "adapter_hex": "0x36c9d22d4eb1aa55639c87781be4ff004e4eaaaa3636d2d29c9c7878e4e40000"
+  },
+  {
+    "A3_hex": "0x7b",
+    "adapter_hex": "0xb24de11eca359966d42b8778ac53ff00c9c99a9ab1b1e2e22b2b787853530000"
+  },
+  {
+    "A3_hex": "0x7d",
+    "adapter_hex": "0xd42be11eac539966b24d8778ca35ff00a9a99c9cd1d1e4e44d4d787835350000"
+  },
+  {
+    "A3_hex": "0x7e",
+    "adapter_hex": "0xe41bd22d9c63aa55b14e8778c936ff009a9aacace2e2d4d44e4e787836360000"
+  },
+  {
+    "A3_hex": "0x81",
+    "adapter_hex": "0x2dd2e41b9c6355aa87784eb136c9ff00acac65651d1dd4d47878b1b1c9c90000"
+  },
+  {
+    "A3_hex": "0x82",
+    "adapter_hex": "0x1ee1d42bac53669987784db235caff009c9c56562e2ee4e47878b2b2caca0000"
+  },
+  {
+    "A3_hex": "0x84",
+    "adapter_hex": "0x1ee1b24dca35669987782bd453acff009a9a36364e4ee2e27878d4d4acac0000"
+  },
+  {
+    "A3_hex": "0x87",
+    "adapter_hex": "0x36c9d22db14e55aa9c6378871be4ff00b1b155553636d2d263638787e4e40000"
+  },
+  {
+    "A3_hex": "0x88",
+    "adapter_hex": "0x2ed1b24dc6395aa58b7417e8639cff00a6a63a3a4e4ed2d27474e8e89c9c0000"
+  },
+  {
+    "A3_hex": "0x8b",
+    "adapter_hex": "0x3ac5e21db14e6996ac53748b27d8ff00b1b169693a3ae2e253538b8bd8d80000"
+  },
+  {
+    "A3_hex": "0x8d",
+    "adapter_hex": "0x5ca3e41bd12e6996ca35728d47b8ff00d1d169695c5ce4e435358d8db8b80000"
+  },
+  {
+    "A3_hex": "0x8e",
+    "adapter_hex": "0x6c93d42be21d5aa5c936718e47b8ff00e2e25a5a6c6cd4d436368e8eb8b80000"
+  },
+  {
+    "A3_hex": "0x90",
+    "adapter_hex": "0x36c98e71e21d5aa5936c2bd447b8ff00a6a61e1e7272caca6c6cd4d4b8b80000"
+  },
+  {
+    "A3_hex": "0x93",
+    "adapter_hex": "0x1ee1c6398d7255aab44b6c9327d8ff008d8d55551e1ec6c64b4b9393d8d80000"
+  },
+  {
+    "A3_hex": "0x95",
+    "adapter_hex": "0x1ee1a6598b7433ccd22d6a9547b8ff008b8b33331e1ea6a62d2d9595b8b80000"
+  },
+  {
+    "A3_hex": "0x96",
+    "adapter_hex": "0x3cc3cc33aa555aa5996669960ff0ff00aaaa5a5a3c3ccccc66669696f0f00000"
+  },
+  {
+    "A3_hex": "0x99",
+    "adapter_hex": "0x3cc3cc33a55a55aa966966990ff0ff00a5a555553c3ccccc69699999f0f00000"
+  },
+  {
+    "A3_hex": "0x9a",
+    "adapter_hex": "0x4eb1a659d42b3cc38d72659a17e8ff00d4d43c3c4e4ea6a672729a9ae8e80000"
+  },
+  {
+    "A3_hex": "0x9c",
+    "adapter_hex": "0x2ed1c639b24d5aa58b74639c17e8ff00b2b25a5a2e2ec6c674749c9ce8e80000"
+  },
+  {
+    "A3_hex": "0x9f",
+    "adapter_hex": "0x4eb1c936d22d55aae41b639c7887ff00d1d156564d4dcaca1b1b9c9c87870000"
+  },
+  {
+    "A3_hex": "0xa0",
+    "adapter_hex": "0x3ac58e71d22d6699a35c17e84bb4ff009a9a2e2e7272c6c65c5ce8e8b4b40000"
+  },
+  {
+    "A3_hex": "0xa3",
+    "adapter_hex": "0x2ed1ca358d726996b8475ca31be4ff008d8d69692e2ecaca4747a3a3e4e40000"
+  },
+  {
+    "A3_hex": "0xa5",
+    "adapter_hex": "0x3cc3cc3399666996aa555aa50ff0ff00999969693c3ccccc5555a5a5f0f00000"
+  },
+  {
+    "A3_hex": "0xa6",
+    "adapter_hex": "0x728d9a65d42b3cc3b14e59a617e8ff00d4d43c3c72729a9a4e4ea6a6e8e80000"
+  },
+  {
+    "A3_hex": "0xa9",
+    "adapter_hex": "0x78879a65d12e33ccb44b56a91de2ff00d1d1333378789a9a4b4ba9a9e2e20000"
+  },
+  {
+    "A3_hex": "0xaa",
+    "adapter_hex": "0x3cc3cc3396696699a55a55aa0ff0ff00969666663c3ccccc5a5aaaaaf0f00000"
+  },
+  {
+    "A3_hex": "0xac",
+    "adapter_hex": "0x1ee1ca35b24d6699877853ac2bd4ff00b2b266661e1ecaca7878acacd4d40000"
+  },
+  {
+    "A3_hex": "0xaf",
+    "adapter_hex": "0x4eb1c53ae21d6996d82753ac748bff00e1e16a6a4d4dc6c62727acac8b8b0000"
+  },
+  {
+    "A3_hex": "0xb1",
+    "adapter_hex": "0x9c63e41b2dd255aa36c94eb18778ff002d2d55559c9ce4e4c9c9b1b178780000"
+  },
+  {
+    "A3_hex": "0xb2",
+    "adapter_hex": "0xac53d42b1ee1669935ca4db28778ff001e1e6666acacd4d4cacab2b278780000"
+  },
+  {
+    "A3_hex": "0xb4",
+    "adapter_hex": "0x3ac5d22d8e716699a35c4bb417e8ff008e8e66663a3ad2d25c5cb4b4e8e80000"
+  },
+  {
+    "A3_hex": "0xb7",
+    "adapter_hex": "0x728de11ec63955aad8274bb46c93ff00c5c556567171e2e22727b4b493930000"
+  },
+  {
+    "A3_hex": "0xb8",
+    "adapter_hex": "0x36c9e21d8e715aa5936c47b82bd4ff008e8e5a5a3636e2e26c6cb8b8d4d40000"
+  },
+  {
+    "A3_hex": "0xbb",
+    "adapter_hex": "0x728dd12eca356996e41b47b85ca3ff00c9c96a6a7171d2d21b1bb8b8a3a30000"
+  },
+  {
+    "A3_hex": "0xbd",
+    "adapter_hex": "0xe41bd12e5ca36996728d47b8ca35ff0059596c6ce1e1d4d48d8db8b835350000"
+  },
+  {
+    "A3_hex": "0xbe",
+    "adapter_hex": "0xd42be21d6c935aa5718e47b8c936ff006a6a5c5cd2d2e4e48e8eb8b836360000"
+  },
+  {
+    "A3_hex": "0xc0",
+    "adapter_hex": "0x5ca38e71b44b6699c53a17e82dd2ff009c9c4e4e7474a6a63a3ae8e8d2d20000"
+  },
+  {
+    "A3_hex": "0xc3",
+    "adapter_hex": "0x5aa5aa5599666996cc333cc30ff0ff00999969695a5aaaaa3333c3c3f0f00000"
+  },
+  {
+    "A3_hex": "0xc5",
+    "adapter_hex": "0xb44b5ca3718e9966d22d3ac517e8ff0071719999b4b45c5c2d2dc5c5e8e80000"
+  },
+  {
+    "A3_hex": "0xc6",
+    "adapter_hex": "0x748b9c63b24d5aa5d12e39c617e8ff00b2b25a5a74749c9c2e2ec6c6e8e80000"
+  },
+  {
+    "A3_hex": "0xc9",
+    "adapter_hex": "0x78879c63b14e55aad22d36c91be4ff00b1b1555578789c9c2d2dc9c9e4e40000"
+  },
+  {
+    "A3_hex": "0xca",
+    "adapter_hex": "0xb8475ca3728d9669d12e35ca1be4ff0072729696b8b85c5c2e2ecacae4e40000"
+  },
+  {
+    "A3_hex": "0xcc",
+    "adapter_hex": "0x5aa5aa5596696699c33c33cc0ff0ff00969666665a5aaaaa3c3cccccf0f00000"
+  },
+  {
+    "A3_hex": "0xcf",
+    "adapter_hex": "0x2ed1a35ce41b6996b84735ca728dff00e1e16c6c2b2ba6a64747caca8d8d0000"
+  },
+  {
+    "A3_hex": "0xd1",
+    "adapter_hex": "0x9c63748b4db2a55ac6392ed117e8ff004d4da5a59c9c74743939d1d1e8e80000"
+  },
+  {
+    "A3_hex": "0xd2",
+    "adapter_hex": "0x5ca3b44b8e716699c53a2dd217e8ff008e8e66665c5cb4b43a3ad2d2e8e80000"
+  },
+  {
+    "A3_hex": "0xd4",
+    "adapter_hex": "0xca35b24d1ee1669953ac2bd48778ff001e1e6666cacab2b2acacd4d478780000"
+  },
+  {
+    "A3_hex": "0xd7",
+    "adapter_hex": "0xe21d718e36c9a55ab8472bd46c93ff003535a6a6e1e172724747d4d493930000"
+  },
+  {
+    "A3_hex": "0xd8",
+    "adapter_hex": "0xc639728d1ee1aa55936c27d84bb4ff001e1eaaaac6c672726c6cd8d8b4b40000"
+  },
+  {
+    "A3_hex": "0xdb",
+    "adapter_hex": "0xe21db14e3ac56996748b27d8ac53ff0039396a6ae1e1b2b28b8bd8d853530000"
+  },
+  {
+    "A3_hex": "0xdd",
+    "adapter_hex": "0x748bb14eac536996e21d27d83ac5ff00a9a96c6c7171b4b41d1dd8d8c5c50000"
+  },
+  {
+    "A3_hex": "0xde",
+    "adapter_hex": "0xb44b728d6c93aa55e11e27d839c6ff006a6aacacb2b274741e1ed8d8c6c60000"
+  },
+  {
+    "A3_hex": "0xe1",
+    "adapter_hex": "0x6c93b44b8d7255aac6391ee127d8ff008d8d55556c6cb4b43939e1e1d8d80000"
+  },
+  {
+    "A3_hex": "0xe2",
+    "adapter_hex": "0xac53748b4eb19669c53a1de227d8ff004e4e9696acac74743a3ae2e2d8d80000"
+  },
+  {
+    "A3_hex": "0xe4",
+    "adapter_hex": "0xca35728d2ed19669a35c1be447b8ff002e2e9696caca72725c5ce4e4b8b80000"
+  },
+  {
+    "A3_hex": "0xe7",
+    "adapter_hex": "0xd22db14e36c955aa78871be49c63ff0035355656d1d1b2b28787e4e463630000"
+  },
+  {
+    "A3_hex": "0xe8",
+    "adapter_hex": "0xc639b24d2ed15aa5639c17e88b74ff002e2e5a5ac6c6b2b29c9ce8e874740000"
+  },
+  {
+    "A3_hex": "0xeb",
+    "adapter_hex": "0xd22d718e3ac59966b44b17e85ca3ff0039399a9ad1d172724b4be8e8a3a30000"
+  },
+  {
+    "A3_hex": "0xed",
+    "adapter_hex": "0xb44b718e5ca39966d22d17e83ac5ff0059599c9cb1b174742d2de8e8c5c50000"
+  },
+  {
+    "A3_hex": "0xee",
+    "adapter_hex": "0x748bb24d9c635aa5d12e17e839c6ff009a9a5c5c7272b4b42e2ee8e8c6c60000"
+  },
+  {
+    "A3_hex": "0xf0",
+    "adapter_hex": "0x6699aa5596695aa5c33c0ff033ccff0096965a5a6666aaaa3c3cf0f0cccc0000"
+  },
+  {
+    "A3_hex": "0xf3",
+    "adapter_hex": "0x3ac58b74d8276996ac531de24eb1ff00c9c978782b2b9a9a5353e2e2b1b10000"
+  },
+  {
+    "A3_hex": "0xf5",
+    "adapter_hex": "0x5ca38d72b8476996ca351be42ed1ff00a9a978784d4d9c9c3535e4e4d1d10000"
+  },
+  {
+    "A3_hex": "0xf6",
+    "adapter_hex": "0x9c634eb17887aa55c9361be42dd2ff006a6ab8b88e8e5c5c3636e4e4d2d20000"
+  },
+  {
+    "A3_hex": "0xf9",
+    "adapter_hex": "0x9c634db2748ba55ac63917e82ed1ff006565b4b48d8d5c5c3939e8e8d1d10000"
+  },
+  {
+    "A3_hex": "0xfa",
+    "adapter_hex": "0x5ca38e71b44b6699c53a17e82dd2ff00a6a674744e4e9c9c3a3ae8e8d2d20000"
+  },
+  {
+    "A3_hex": "0xfc",
+    "adapter_hex": "0x3ac58e71d22d6699a35c17e84bb4ff00c6c672722e2e9a9a5c5ce8e8b4b40000"
+  },
+  {
+    "A3_hex": "0xff",
+    "adapter_hex": "0x6996a55a996655aac33c0ff033ccff0096965a5a6666aaaa3c3cf0f0cccc0000"
+  }
+]
